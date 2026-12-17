@@ -1,0 +1,61 @@
+<!-- Présentation -->
+    <div style="background-color: white; padding: 30px; border-radius: 10px;">
+
+        <!-- Logo -->
+        <div style="background-color: #0E4D2F; width: 90px; height: 90px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+            <span style="color: #E8B10D; font-size: 30px; font-weight: bold;">HB</span>
+        </div>
+
+        <h1 style="color: #0E4D2F; font-size: 2.2em;">
+            Bagne Henry
+        </h1>
+
+        <p style="font-size: 14px; font-style: italic;">
+            Étudiant en Licence 1 informatique à l'ESGAE, Brazzaville.
+        </p>
+
+        <p>
+            Je découvre le développement Web et je veux créer des services numériques utiles en Afrique.
+        </p>
+
+        <hr style="border: none; border-top: 1px solid #CCCCCC;">
+
+        <p>
+            Mon école :
+            <a href="https://www.esgae.org/" style="color: #C0531E; text-decoration: none;">Site de l'ESGAE</a>
+        </p>
+
+        <!-- Navigation -->
+        <nav style="margin-top: 15px; margin-bottom: 25px;">
+            <a href="index.html" style="color: #C0531E; text-decoration: none;">Accueil</a>
+
+            <a href="loisirs.html" style="color: #C0531E; text-decoration: none; margin-left: 5px;">Mes loisirs</a>
+
+            <a href="contact.html" style="color: #C0531E; text-decoration: none; margin-left: 5px;">Me contacter</a>
+        </nav>
+
+        <!-- Apprentissage -->
+        <h2 style="color: #0E4D2F; border-bottom: 3px solid #E8B10D; padding-bottom: 4px;">
+            Ce que j'apprends
+        </h2>
+
+        <ul>
+            <li>HTML : structurer une page</li>
+            <li>CSS : la mettre en forme</li>
+            <li>JavaScript : la rendre interactive</li>
+            <li>Linux et la ligne de commande</li>
+        </ul>
+
+        <!-- Objectifs -->
+        <h2 style="color: #0E4D2F; border-bottom: 3px solid #E8B10D; padding-bottom: 4px; margin-top: 30px;">
+            Mes objectifs pour l'année
+        </h2>
+
+        <ul>
+            <li>Maîtriser les bases du développement Web.</li>
+            <li>Créer mon premier site personnel.</li>
+            <li>Réaliser des projets informatiques.</li>
+            <li>Développer mes compétences en programmation.</li>
+        </ul>
+
+    </div>
